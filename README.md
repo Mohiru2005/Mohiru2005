@@ -35,10 +35,6 @@ Computer Science and Engineering student at **KL University**, interested in sof
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=YoloV8nWeedDetection&theme=tokyonight&hide_border=true" />
 </a>
 
-<a href="https://github.com/Mohiru2005/NexusHome">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=NexusHome&theme=tokyonight&hide_border=true" />
-</a>
-
 <a href="https://github.com/Mohiru2005/CVR">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=CVR&theme=tokyonight&hide_border=true" />
 </a>
@@ -107,8 +103,6 @@ Computer Science and Engineering student at **KL University**, interested in sof
 - Implemented MQTT communication between IoT devices and Django backend services.
 - Built a centralized dashboard for real-time sensor monitoring and device status.
 - Integrated remote appliance control and automation features.
-
-[View NexusHome](https://github.com/Mohiru2005/NexusHome)
 
 ### 🌱 Asymmetric Attention YOLOv8 for Weed-Crop Detection
 
