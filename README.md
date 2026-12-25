@@ -1,3 +1,4 @@
+
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=180&section=header&text=MOHITH&fontSize=65&fontColor=ffffff&animation=fadeIn)
 
 <div align="center">
@@ -30,28 +31,32 @@ Computer Science and Engineering student at **KL University**, interested in sof
 
 <div align="center">
 
+<a href="https://github.com/Mohiru2005/YoloV8nWeedDetection">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=YoloV8nWeedDetection&theme=tokyonight&hide_border=true" />
+</a>
+
 <a href="https://github.com/Mohiru2005/NexusHome">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=NexusHome&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=NexusHome&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/Mohiru2005/CVR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=CVR&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=CVR&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/Mohiru2005/IOT_PROJECT_AG">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_AG&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_AG&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/Mohiru2005/IOT_PROJECT_DJANGO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_DJANGO&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_DJANGO&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/Mohiru2005/SmartMealTracker">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=SmartMealTracker&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=SmartMealTracker&theme=tokyonight&hide_border=true" />
 </a>
 
 <a href="https://github.com/Mohiru2005/Tomato">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=Tomato&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=Tomato&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -114,6 +119,8 @@ Computer Science and Engineering student at **KL University**, interested in sof
 - Conducted a controlled 50-epoch experiment.
 - Achieved **0.690 mAP@0.5**.
 - Achieved **2.8 ms inference per image** on a T4 GPU.
+
+[View YOLOv8n Weed Detection](https://github.com/Mohiru2005/YoloV8nWeedDetection)
 
 ---
 
