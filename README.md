@@ -1,5 +1,7 @@
 ![Header](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=180&section=header&text=MOHITH&fontSize=65&fontColor=ffffff&animation=fadeIn)
 
+<div align="center">
+
 # 👋 Hey, I'm Mohith!
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=00D4FF&width=600&lines=Python+Developer;AI+%26+Machine+Learning+Enthusiast;Edge+Computing+Researcher;Building+Real-World+Applications)
@@ -7,18 +9,58 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Mohiru2005-black?style=for-the-badge&logo=github)](https://github.com/Mohiru2005)
 [![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail)](mailto:pesalamohith@gmail.com)
 
+</div>
+
 ---
 
 ## 👨‍💻 About Me
 
 Computer Science and Engineering student at **KL University**, interested in software development, Artificial Intelligence and Edge Computing.
 
-- 🐍 Python and backend development
-- 🤖 Artificial Intelligence and Machine Learning
-- 🌱 Computer Vision and Agricultural Object Detection
-- ☁️ Cloud Computing, Docker and Kubernetes
-- 🔌 IoT and Edge Computing
-- 📜 Co-inventor of a published Indian patent application
+- 🐍 Python and backend development.
+- 🤖 Artificial Intelligence and Machine Learning.
+- 🌱 Computer Vision and Agricultural Object Detection.
+- ☁️ Cloud Computing, Docker and Kubernetes.
+- 🔌 IoT and Edge Computing.
+- 📜 Co-inventor of a published Indian patent application.
+
+---
+
+## 🚀 My Featured Repositories
+
+<div align="center">
+
+<a href="https://github.com/Mohiru2005/NexusHome">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=NexusHome&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Mohiru2005/CVR">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=CVR&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Mohiru2005/IOT_PROJECT_AG">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_AG&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Mohiru2005/IOT_PROJECT_DJANGO">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=IOT_PROJECT_DJANGO&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Mohiru2005/SmartMealTracker">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=SmartMealTracker&theme=tokyonight&hide_border=true" />
+</a>
+
+<a href="https://github.com/Mohiru2005/Tomato">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Mohiru2005&repo=Tomato&theme=tokyonight&hide_border=true" />
+</a>
+
+</div>
+
+<div align="center">
+
+[![Explore All Repositories](https://img.shields.io/badge/Explore_All_Repositories-00D4FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Mohiru2005?tab=repositories)
+
+</div>
 
 ---
 
@@ -30,16 +72,16 @@ Computer Science and Engineering student at **KL University**, interested in sof
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-**Development**
+**Web Development**
 
 ![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-**AI / ML**
+**AI / Machine Learning**
 
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![YOLO](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge)
+![YOLOv8](https://img.shields.io/badge/YOLOv8-111F68?style=for-the-badge)
 
 **Cloud & DevOps**
 
@@ -50,29 +92,28 @@ Computer Science and Engineering student at **KL University**, interested in sof
 
 ---
 
-## 🚀 Featured Projects
+## 💡 Featured Projects
 
-### 🏠 NexusHome
-**AI-Powered Smart Home Automation**
+### 🏠 NexusHome — AI-Powered Smart Home Automation
 
-`Python` `Django` `MQTT` `NumPy` `SQLite`
+**Technologies:** Python · Django · MQTT · NumPy · SQLite
 
-- Real-time IoT device monitoring and remote appliance control.
-- MQTT communication between IoT devices and backend services.
-- Centralized dashboard for sensor data and device status.
+- Developed an AI-powered smart home automation system.
+- Implemented MQTT communication between IoT devices and Django backend services.
+- Built a centralized dashboard for real-time sensor monitoring and device status.
+- Integrated remote appliance control and automation features.
 
-[View Project](https://github.com/Mohiru2005/NexusHome)
+[View NexusHome](https://github.com/Mohiru2005/NexusHome)
 
 ### 🌱 Asymmetric Attention YOLOv8 for Weed-Crop Detection
 
-`Python` `PyTorch` `YOLOv8` `CBAM`
+**Technologies:** Python · PyTorch · YOLOv8 · CBAM
 
 - Designed an asymmetric attention-routing architecture for agricultural object detection.
-- Implemented a custom residual CBAM module.
+- Implemented a custom residual CBAM module with learnable scaling.
+- Conducted a controlled 50-epoch experiment.
 - Achieved **0.690 mAP@0.5**.
 - Achieved **2.8 ms inference per image** on a T4 GPU.
-
-[Explore My Repositories](https://github.com/Mohiru2005?tab=repositories)
 
 ---
 
@@ -83,12 +124,12 @@ Computer Science and Engineering student at **KL University**, interested in sof
 ![Patent](https://img.shields.io/badge/Indian_Patent-Published-7B2FF7?style=for-the-badge)
 
 - **Role:** Co-Inventor
-- **Application No.:** 202641133140 A
+- **Application Number:** 202641133140 A
 - **Filed:** 05 November 2026
 - **Published:** 13 November 2026
 - **Publication:** Indian Patent Office Journal No. 46/2026
 
-Research focused on edge-oriented agricultural object detection using spatial attention and density-gated routing.
+Research focused on edge-oriented agricultural object detection using spatial attention and density-gated routing to reduce computational requirements.
 
 ---
 
@@ -96,8 +137,8 @@ Research focused on edge-oriented agricultural object detection using spatial at
 
 | Qualification | Institution | Score |
 |---|---|---|
-| B.Tech CSE | KL University | 9.34 CGPA |
-| Intermediate MPC | Narayana Junior College | 89% |
+| B.Tech – Computer Science and Engineering | KL University | 9.34 CGPA |
+| Intermediate – MPC | Narayana Junior College | 89% |
 | SSC | B.V.N.Z.R.P.P High School | 98% |
 
 ---
@@ -108,6 +149,7 @@ Research focused on edge-oriented agricultural object detection using spatial at
 - 📜 Git Foundations Certification.
 - 🔬 Co-inventor of a published Indian patent application.
 - 🛡️ Participated in a four-day Cybersecurity Workshop conducted by Cyberyaan.
+- 💻 Developed full-stack web applications using Python, Django and MySQL.
 
 ---
 
@@ -123,8 +165,14 @@ Research focused on edge-oriented agricultural object detection using spatial at
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mohiru2005-black?style=for-the-badge&logo=github)](https://github.com/Mohiru2005)
 
-[![Email](https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:pesalamohith@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact_Me-red?style=for-the-badge&logo=gmail)](mailto:pesalamohith@gmail.com)
 
 ---
 
+<div align="center">
+
+### 💡 Code. Experiment. Innovate. Repeat.
+
 ![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:090979,50:00D4FF,100:7B2FF7&height=100&section=footer)
+
+</div>
