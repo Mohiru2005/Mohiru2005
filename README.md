@@ -23,7 +23,7 @@ Computer Science and Engineering student at **KL University**, interested in sof
 - 🌱 Computer Vision and Agricultural Object Detection.
 - ☁️ Cloud Computing, Docker and Kubernetes.
 - 🔌 IoT and Edge Computing.
-- 📜 Co-inventor of a published Indian patent application.
+- 📜 Inventor of a published Indian patent application.
 
 ---
 
